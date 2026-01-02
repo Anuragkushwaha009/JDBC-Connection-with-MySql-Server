@@ -1,0 +1,8 @@
+book_no,title,sub_code,author,publisher,status,yop,price
+MA004,Vectors 2,mat,Richard,PQR,s ,2000,650
+MA005,Additon,mat,Richard,PQR,s ,2001,750
+MA006,Multiplication,mat,Richard,PQR,s ,2002,650
+PH003,Gravity,phy,Einestein,ZDR,s ,1920,200
+PH004,Motion,phy,Einestein,ZDR,s ,1921,300
+PH005,Relavity,phy,Einestein,ZDR,s ,1922,350
+PH006,Speed,phy,Einestein,ZDR,s ,1923,200
